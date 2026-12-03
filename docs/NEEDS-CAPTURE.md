@@ -8,19 +8,13 @@ Format: **pack / item — field** — what's wrong, what was used as a placehold
 
 ## Open
 
-- **Design engine — DATA COMPLETE; only a few shadowed cells to verify.** All
-  rules coded + tested; both tables transcribed from clean book photos:
-  - ✅ **Chassis Table** (p.170-171) — full `tools/data/chassis.json` (59 chassis).
-  - ✅ **Power Plant Table** (p.167-169) — full `tools/data/powerplants.json`
-    (all 7 engine types, 86 entries).
-  - ✅ **Mark-Up Factor** — `cost = DP × Mark-Up × 100` (p.115).
-  - Minor: a handful of camera-shadowed cells flagged with `_note` in the JSON
-    (Sport Cruiser/Yacht sail DP, Airliner chassis DP, Tilt-wing UAV M/L DP,
-    Walker Micro body). Verify off the book if exactness matters.
-  - The remaining engine work is the **Phase-2 Design-tab UI**, not data.
+Nothing open.
 
 ## Resolved
 
+- **Design engine — camera-shadowed cells** (Sport Cruiser/Yacht sail DP, Airliner chassis DP, Tilt-wing UAV M/L DP,
+  Walker Micro body) — the tables were re-transcribed on 2026-11-07 by two independent passes that agreed cell by
+  cell (docs/DESIGN-DATA-CHECK.md); the old `chassis.json`/`powerplants.json` with the flagged cells were deleted.
 - **r2-vehicle-mods / ECCM — per-level cost** — clean straight-on photo of p.138
   (IMG_6434) read the cost column: L1 10,000¥, L2 30,000¥, L3 100,000¥,
   L4 100,000¥, L5 150,000¥, L6 250,000¥, L7 750,000¥, L8 2.5M¥, L9 6M¥, L10 12M¥
