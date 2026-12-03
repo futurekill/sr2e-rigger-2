@@ -31,8 +31,8 @@ GM reference). Not compendium content.
   Resistance, Gremlins. (The others on p.14-15 — Adrenaline Surge, Bio-Rejection,
   Blind, Deaf, Night Vision/Blindness — are SR Companion qualities Rigger 2 only
   annotates for rigging; out of scope.)
-- **The Mechanic (contact, p.19)** — a contact archetype. ❓ Could ship as a
-  sample NPC actor; optional, low priority.
+- **The Mechanic (contact, p.19)** — ✅ a `contact` item in `r2-contacts`; the labour rates are system rules
+  (mechanic quotes, sr2e 0.149.0). The book prints no stat block, so there is no NPC actor (checked 2026-12-03).
 
 ## New Toys (book p.91–107) — item content
 - **Weapons (p.92–95)** — ✅ 16 in `r2-vehicle-weapons`.
