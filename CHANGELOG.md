@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.14.0 — 2026-12-04
 
 ### Changed
 - **TAPS Sharpshooter and IPA ClearSight Autosofts are drone options now** (p.99–100; needs sr2e 0.181.0): vehicle

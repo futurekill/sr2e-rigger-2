@@ -137,7 +137,7 @@ Object.assign(CUSTOM, {
     rows: [{ availability: "8/72 hours", streetIndex: 1.5 }], skills: VBR, equipment: "Vehicle kit" },
   "BattleTac FDDM Receiver Module": simple("P x 35000", "10/21 days", 3, 64, 4, "Microtronics shop", { skills: ["computerBR"], f: { cf: "0", load: "0" }, page: "p.136" }),
   "BattleTac IVIS Receiver Module": simple("P x 25000", "8/14 days", 3, 64, 4, "Microtronics shop", { skills: ["computerBR"], f: { cf: "0", load: "0" }, page: "p.136-137" }),
-  // Autosofts (p.99–100): only the priced ratings are rows; higher ratings are the GM's (docs/PLAN-autosofts.md B).
+  // Autosofts (p.99–100): only the priced ratings are rows; higher ratings are the GM's (docs/archive/plans/PLAN-autosofts.md B).
   "TAPS Sharpshooter Autosoft": { ...table([{ cost: 250000, availability: "8/14 days", streetIndex: 3, cf: 1, load: 0 }, { cost: 500000, availability: "8/14 days", streetIndex: 3, cf: 1, load: 0 }], "72", "6", "Microtronics kit, vehicle shop", ["computerBR"]), page: "p.99" },
   "IPA ClearSight Autosoft": { ...table([{ cost: 250000, availability: "8/14 days", streetIndex: 3, cf: 1, load: 0 }, { cost: 500000, availability: "8/14 days", streetIndex: 3, cf: 1, load: 0 }, { cost: 750000, availability: "8/14 days", streetIndex: 3, cf: 1, load: 0 }], "72", "6", "Microtronics kit, vehicle shop", ["computerBR"]), page: "p.100" },
   "Electronic Countermeasures (ECM)": { ...table(elec(
