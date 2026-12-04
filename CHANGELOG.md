@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+- **TAPS Sharpshooter and IPA ClearSight Autosofts are drone options now** (p.99–100; needs sr2e 0.181.0): vehicle
+  mods in Rigger 2 Vehicle Mods (design Rating × 2,500 points, CF 0; customization Rating × 250,000¥, CF 1, Computer
+  B/R TN 6, 72 hours), drones only, at the priced ratings (TAPS 1–2, ClearSight 1–3; higher ratings are the GM's).
+  The old gear entries in Rigger 2 Sensors are gone; a world copy of one stays as inert gear.
+
 ## 0.13.0 — 2026-12-03
 
 ### Changed

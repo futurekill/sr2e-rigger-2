@@ -101,7 +101,7 @@ function formulaSyntaxOk(v) {
       if (v && !formulaSyntaxOk(v)) note(`${f}: ${k} "${v}" isn't a valid formula (R B P C E K L, numbers, + - x / ^ ( ) , floor ceil min max)`);
     }
     for (const t of sys.restrictions ?? []) {
-      if (!/^(only|not|engine|notWith):[A-Za-z,-]+$|^(notDrone|needsEngineCustom|needsRemote|needsRiggerBase|needsSensors|notAircraftUnlessElectric)$|^minBody:\d+$/.test(t)) note(`${f}: unknown restriction "${t}"`);
+      if (!/^(only|not|engine|notWith):[A-Za-z,-]+$|^(notDrone|droneOnly|needsEngineCustom|needsRemote|needsRiggerBase|needsSensors|notAircraftUnlessElectric)$|^minBody:\d+$/.test(t)) note(`${f}: unknown restriction "${t}"`);
     }
     if (typeof sys.designable !== "boolean") note(`${f}: designable must be true or false`);
     // Customization Specifications (system docs/archive/plans/PLAN-vehicle-customization.md C2).

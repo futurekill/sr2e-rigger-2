@@ -58,12 +58,7 @@ const GEAR = [
   { name: "Audio/Visual Screen Displays", weight: 0.5, rating: 0, cost: 100, avail: "2/24 hours", legality: "Legal",
     notes: "LCD screens that mirror the rigger's point of view (a drone's sensor feed) for passengers who aren't jacked in; one screen shows one drone at a time, up to the deck's Rating. Cost 100¥ each. Street Index 1. Rigger 2." },
   { name: "Intercom Speaker", weight: 0, rating: 0, cost: 25, avail: "2/24 hours", legality: "Legal",
-    notes: "A two-way intercom letting the rigger and passengers talk while the rigger is jacked in (speaking is a Complex Action for a jacked-in rigger). Cost 25¥. Street Index 1. Rigger 2." },
-  // --- Autosofts (book p.99-100): add their Rating to a drone's Pilot for one task ---
-  { name: "TAPS Sharpshooter Autosoft", category: "autosoft", weight: 0, rating: 1, cost: 250000, avail: "8/14 days", legality: "Restricted",
-    notes: "Target-acquisition expert system (Rating 1–5) that adds its Rating to a drone's Pilot Rating for Gunnery Tests, letting the drone fight effectively without a rigger jacked in. Parts cost = Rating × 250,000¥ (R1–2; R3–5 GM's discretion); Street Index 3; Base Time 72 hrs; needs Computer B/R. Rigger 2." },
-  { name: "IPA ClearSight Autosoft", category: "autosoft", weight: 0, rating: 1, cost: 250000, avail: "8/14 days", legality: "Restricted",
-    notes: "Imagery-analysis expert system (Rating 1–5) that adds its Rating to a drone's Pilot Rating for Perception Tests (a rigger can use it in conjunction with their own Intelligence). Parts cost = Rating × 250,000¥ (R1–3; R4–5 GM's discretion); Street Index 3; Base Time 72 hrs; needs Computer B/R. Rigger 2." }
+    notes: "A two-way intercom letting the rigger and passengers talk while the rigger is jacked in (speaking is a Complex Action for a jacked-in rigger). Cost 25¥. Street Index 1. Rigger 2." }
 ];
 
 let n = 0;
