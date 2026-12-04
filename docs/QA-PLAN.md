@@ -141,6 +141,11 @@ These catch the cheap mistakes before opening Foundry. Run from the repo root.
       chassis, nose pointing down, rotation locked, token sized by Body (Sports Car 2×4 squares).
 - [ ] Give one of them a custom picture, redesign it on another chassis: the custom picture stays.
 
+## Missile/rocket mounts (0.13.0; system ≥ 0.180.0)
+- [ ] Workshop → Modifications lists External (10 DP, 0.5 CF) and Internal (20 DP, 2 CF) Missile/Rocket Mount; adding
+      one with no security/military multiplier shows the p.131 Mark-Up problem.
+- [ ] The Aztechnology Aguilar-EX (factory ×5 External Missile/Rocket Mount) keeps its printed Signature and Cargo.
+
 ## Vehicle List (0.8.0; system ≥ 0.145.0)
 - [ ] `node tools/gen-vehicle-list.mjs --check` and `npm run validate` pass (169 rows; identity map resolves).
 - [ ] R2 Vehicles compendium: 169 entries; Chrysler Nissan Patrol-1 shows Turbocharging (2), Thermal Baffles (1) and

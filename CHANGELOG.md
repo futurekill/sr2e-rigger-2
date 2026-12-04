@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.13.0 — 2026-12-03
+
+### Changed
+- **External and Internal Missile/Rocket Mounts can be designed in** (p.133; needs sr2e 0.180.0). The book prints no
+  Design Specifications for them, so they take a firmpoint's (a ruling, wiki Rulings): external 10 points, 0.5 CF,
+  10 kg; internal 20 points, 2 CF of actuators (the system adds 3 CF per 2 loaded missiles), 10 kg. Their notes now
+  state p.133's rules (the old internal note's "Body × 3 rounds" was wrong). Catalog vehicles' factory mounts are
+  unchanged.
+
 ## 0.12.3 — 2026-11-26
 
 ### Fixed
