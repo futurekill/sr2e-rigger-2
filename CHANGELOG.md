@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.1 — 2026-12-19
+
+- Verified on Foundry v14 (14.369): every compendium entry loads there. Foundry v13 still works. No content
+  changes.
+
 ## 0.14.0 — 2026-12-04
 
 ### Changed

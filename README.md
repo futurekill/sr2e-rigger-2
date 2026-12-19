@@ -1,6 +1,6 @@
 # Shadowrun 2E: Rigger 2
 
-A Foundry VTT V13 module bringing *Rigger 2* (FASA 7906) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). Vehicles and drones, vehicle modifications, vehicle weapons, rigger cyberware and electronics, edges and flaws, and the Mechanic contact.
+A Foundry VTT module bringing *Rigger 2* (FASA 7906) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). Vehicles and drones, vehicle modifications, vehicle weapons, rigger cyberware and electronics, edges and flaws, and the Mechanic contact.
 
 ## Contents
 
@@ -21,7 +21,7 @@ A Foundry VTT V13 module bringing *Rigger 2* (FASA 7906) to the [Shadowrun 2nd E
 
 ## Requirements
 
-- Foundry VTT V13
+- Foundry VTT V13 or V14
 - The `sr2e` system, version 0.10.0 or later
 
 ## Installation

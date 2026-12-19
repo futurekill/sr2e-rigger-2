@@ -155,3 +155,6 @@ These catch the cheap mistakes before opening Foundry. Run from the repo root.
 - [ ] Rigger 2 Vehicle Mods lists TAPS Sharpshooter Autosoft and IPA ClearSight Autosoft (vehicle mods, drones only);
       Rigger 2 Sensors no longer lists them as gear.
 - [ ] Each cites p.99–100; `npm run validate` passes.
+
+## Foundry v14
+- [x] On 14.369 every pack opens with no invalid entry (2026-12-19). Repeat on each new v14 build the table moves to.
